@@ -58,20 +58,20 @@ omM_av <- aov(as.vector(as.matrix(omM)) ~ factor(rep(1:6, each = 4))
 summary(omM_av)
 TukeyHSD(omM_av)
 
-# one more time repeating the above for avg total bristles
-bristle <- data.frame(
-  w1118 = c(559, 526, 544, 518),
-  gal4 = c(525, 480, 495, 487),
-  lacz = c(561, 595, 582, 567),
-  mnb = c(522, 508, 493, 498),
-  foxo = c(12, 27, 16, 12),
-  mnfo = c(47, 42, 18, 34)
+# inputting total eye area data now
+eyes <- data.frame(
+  w1118 = c(118524.419, 127118.219, 111383.234, 103895.314),
+  gal4 = c(101213.821, 97533.308, 92424.670, 97846.094),
+  lacz = c(120209.118, 118981.909, 120803.521, 122932.352),
+  mnb = c(104705.805, 110528.919, 101646.266, 102324.709),
+  foxo = c(50156.934, 52567.940, 53450.640, 50493.095),
+  mnfo = c(76494.890, 78554.152, 76191.010, 69692.091)
 )
 
-bristle_av <- aov(as.vector(as.matrix(bristle)) ~ factor(rep(1:6, each = 4))
-                  )
-summary(bristle_av)
-TukeyHSD(bristle_av)
+eye_av <- aov(as.vector(as.matrix(eyes)) ~ factor(rep(1:6, each = 4)))
+
+summary(eye_av)
+TukeyHSD(eye_av)
 
 # one more time repeating the above for avg total bristles
 bristle <- data.frame(
