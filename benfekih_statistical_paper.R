@@ -73,5 +73,20 @@ bristle_av <- aov(as.vector(as.matrix(bristle)) ~ factor(rep(1:6, each = 4))
 summary(bristle_av)
 TukeyHSD(bristle_av)
 
+# one more time repeating the above for avg total bristles
+bristle <- data.frame(
+  w1118 = c(559, 526, 544, 518),
+  gal4 = c(525, 480, 495, 487),
+  lacz = c(561, 595, 582, 567),
+  mnb = c(522, 508, 493, 498),
+  foxo = c(12, 27, 16, 12),
+  mnfo = c(47, 42, 18, 34)
+)
+
+bristle_av <- aov(as.vector(as.matrix(bristle)) ~ factor(rep(1:6, each = 4))
+                  )
+summary(bristle_av)
+TukeyHSD(bristle_av)
+
 # additionally, the mean and sd were pulled from the relevant genotype column
 # using the functions mean(dataframe_name$genotype) and sd(dataframe_name$genotype)
