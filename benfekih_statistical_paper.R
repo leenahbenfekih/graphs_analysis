@@ -1,4 +1,4 @@
-## t-tests and one way anova on imageJ data 
+## one way anova on imageJ data 
 ## made by Leenah Benfekih 202311289 
 ## 11/10/2026
 
